@@ -12,6 +12,6 @@ docs/
 # PROTECT ENVIRONMENT & DATA
 aegis_env/
 *.db
-VOGAGE_REPORT_*.txt
+VOYAGE_REPORT_*.txt
 __pycache__/
 .DS_Store
